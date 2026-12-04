@@ -40,6 +40,13 @@ never "fix" a Templafy failure by switching to a built-in slide / canvas / Power
 - **No themes** → `list_themes` needs a valid `agentId` (never call it bare). An empty result means either no
   themes are configured for this tenant *or* the service is briefly unavailable — confirm the connection with
   `find_document_agents`, then it's a tenant/admin matter.
+- **`collect_presentation_context` returns `connectorStatuses`** → not a failure: a knowledge connector the
+  agent uses needs the user's sign-in (`signInUrl`). The agent has answered anyway; show its message and the
+  links, then continue on the same session with the user's reply.
+- **`collect_presentation_context` fails with "This agent cannot plan the presentation"** → not a Templafy fault:
+  the agent needs a knowledge connector only a Templafy admin can make available. Retrying won't help until the
+  admin has made it available, and another agent is no fix. When the user says the admin has, call
+  `collect_presentation_context` again with `workflow.nextArguments` from the error, on the same session.
 - **A Word document (`compose_word_document`) reports a failure status** → read the `status` field; this is
   reported as a normal result, not a tool error. `ValidationFailed` means the document didn't validate —
   nothing was generated, correct the section by `sectionIndex` and resend `final: true`. `Failed` with a

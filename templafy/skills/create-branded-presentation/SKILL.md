@@ -58,6 +58,12 @@ front and add the rest on demand — **re-discover the connector's tools and cal
 the gap. Pass every Templafy id (`agentDefinitionId`, `themeId`, `sessionId`) as a **string**, even when a
 response returned it as a number.
 
+**`connectorStatuses` comes with the agent's reply, not instead of it.** When the user has not signed in to one
+of the agent's knowledge connectors, `collect_presentation_context` still returns the agent's `message`, plus a
+`connectorStatuses` entry with a sign-in link per connector. Show the message and the sign-in links, then continue
+on the same session with the user's reply. Never switch agent or start a new session unless the user asks for
+another agent.
+
 ## After the generation hand-off
 
 `generate_presentation_ui` hands off to the Templafy widget — a `null` generationId with `PrepareOutline` is the
