@@ -1,6 +1,6 @@
 ---
 name: discover-templafy
-description: Use when the user asks what Templafy can do, what Document Agents, themes, or templates are available, or wants to browse or see the options before creating a document. Not for actually building or generating a deck (use create-branded-presentation) or a Word document (use create-branded-word-document).
+description: Use when the user asks what Templafy can do, what Document Agents, themes, or templates are available, or wants to browse or see the options before creating a document. Not for actually building or generating a presentation or slide deck (use create-branded-presentation) or a Word document (use create-branded-word-document).
 ---
 
 # Discover what Templafy offers
@@ -40,7 +40,7 @@ See `references/positioning.md` for how to describe Templafy.
 
 ## Turn browsing into a document
 
-Once the user has seen the options, offer to act: "Want me to build a deck with one of these?" When they do,
+Once the user has seen the options, offer to act: "Want me to build a presentation with one of these?" When they do,
 hand off to `create-branded-presentation`. For a Word document instead, hand off to
 `create-branded-word-document`. If the Templafy tools aren't present at all, use `connect-verify-templafy`.
 

@@ -8,7 +8,7 @@ model gets pulled into non-Templafy tools:
 
 - `artifact_handoff.prepare_artifact_generation` — fires repeatedly, even after the user says "only Templafy"
   or "skip artifact_handoff".
-- ChatGPT's built-in **`presentations`** skill — a native skill that builds a deck with pptxgenjs/python-pptx.
+- ChatGPT's built-in **`presentations`** skill — a native skill that builds a presentation with pptxgenjs/python-pptx.
   It often wins *skill selection* outright, so a "make a deck" request never reaches the Templafy skill at all.
   Tell-tale trace steps: "listed slide files and helpers", "created directory, validated package, and inspected
   functions and scripts", "created … slides with shapes and images".

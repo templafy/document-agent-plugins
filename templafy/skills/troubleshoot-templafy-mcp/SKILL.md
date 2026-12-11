@@ -1,6 +1,6 @@
 ---
 name: troubleshoot-templafy-mcp
-description: Use when a Templafy action fails or behaves unexpectedly — sign-in/OAuth errors, no agents or themes appearing, generation that times out or stalls, a missing download link, the generation view not rendering, or expected Templafy tools not showing up. Not for first-time setup/sign-in (use connect-verify-templafy) or for building a deck or Word document (use create-branded-presentation or create-branded-word-document).
+description: Use when a Templafy action fails or behaves unexpectedly — sign-in/OAuth errors, no agents or themes appearing, generation that times out or stalls, a missing download link, the generation view not rendering, or expected Templafy tools not showing up. Not for first-time setup/sign-in (use connect-verify-templafy) or for building a presentation, slide deck or Word document (use create-branded-presentation or create-branded-word-document).
 ---
 
 # Troubleshoot Templafy
@@ -56,7 +56,7 @@ never "fix" a Templafy failure by switching to a built-in slide / canvas / Power
 - **No widget / no file after `generate_word_ui`** → a `Ready` status with no visible widget is the same class
   of client/app-side rendering issue as the presentation widget below, not a routing or generation failure —
   report it and escalate rather than switching generators.
-- **Times out / stalls** → generation is long-running; a chat-side timeout does **not** mean the deck was lost —
+- **Times out / stalls** → generation is long-running; a chat-side timeout does **not** mean the presentation was lost —
   it may still be generating. Re-check status rather than blindly regenerating (avoid duplicates). Still stuck
   after several minutes → treat it as genuinely stuck and escalate.
 - **No generation view / no file** → `generate_presentation_ui` is *designed* to hand off to the widget: a
@@ -64,7 +64,7 @@ never "fix" a Templafy failure by switching to a built-in slide / canvas / Power
   presentation is being generated in the Templafy view). The real failure is the **widget not rendering after
   that handoff** — a client/app-side issue (e.g. the ChatGPT app's `outputTemplate` widget not displaying).
   Report that the generation view didn't render and escalate; don't switch generators or call Templafy broken.
-- **A non-Templafy deck was produced** → that's a routing problem; see `create-branded-presentation` (and, in
+- **A non-Templafy presentation was produced** → that's a routing problem; see `create-branded-presentation` (and, in
   ChatGPT, the workspace config that lets built-in slide tools win).
 
 Full symptom → cause → fix matrix: `references/reference.md`.

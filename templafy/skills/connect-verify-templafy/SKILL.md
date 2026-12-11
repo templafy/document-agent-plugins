@@ -38,7 +38,7 @@ Templafy.
 
 ## Connect — offer once, respect "no"
 
-Offer briefly: "I can connect Templafy so your deck comes out on-brand — want me to set it up?"
+Offer briefly: "I can connect Templafy so your presentation comes out on-brand — want me to set it up?"
 
 - **Yes** → follow `references/setup.md` for this assistant (add `https://mcp.templafy.com/`, sign in).
   Connecting also needs the tenant's Templafy MCP module enabled and network egress to `*.templafy.com`.

@@ -1,6 +1,6 @@
 # Testing the Templafy skills in ChatGPT
 
-If you tried the Templafy skills in ChatGPT and it built the deck with its own slide tool instead —
+If you tried the Templafy skills in ChatGPT and it built the presentation with its own slide tool instead —
 **that is expected in the current setup, and it is not a bug in the skills.** This guide explains why, how
 to test correctly, and how to make Templafy win for real.
 
@@ -20,7 +20,7 @@ to test correctly, and how to make Templafy win for real.
 1. **The skills are loose, not bundled.** They were added separately from the published Templafy App, before
    ChatGPT had the plugin concept. Loose `SKILL.md`s carry only a name + description — no connector binding and
    no `allow_implicit_invocation` policy. That is the weakest signal ChatGPT has for choosing a skill.
-2. **ChatGPT added a built-in `presentations` skill.** It builds decks with pptxgenjs/python-pptx and is
+2. **ChatGPT added a built-in `presentations` skill.** It builds presentations with pptxgenjs/python-pptx and is
    weighted heavily for exactly the phrase "make a presentation / deck / slides." It out-competes a loose
    third-party skill on selection.
 3. **A mandatory pre-route.** Presentation requests are pushed into `artifact_handoff.prepare_artifact_generation`
@@ -101,7 +101,7 @@ selection.
 
 | Symptom | Cause | Action |
 |---|---|---|
-| Deck built with pptxgenjs/python-pptx; no `find_document_agents` | Built-in `presentations`/`artifact_handoff` won selection | Step 2 (Agent config); Step 3 (bundle skills) |
+| Presentation built with pptxgenjs/python-pptx; no `find_document_agents` | Built-in `presentations`/`artifact_handoff` won selection | Step 2 (Agent config); Step 3 (bundle skills) |
 | Forced Templafy path works, unforced does not | Pure selection problem | Step 2 |
 | Forced path also fails (no Templafy tools / sign-in error) | Connector not reachable | Enable/sign in the connector; `connect-verify-templafy` |
 | Skills present but never listed as chosen | Loose install, weak signal | Step 3 (bundle into App or ship the plugin) |

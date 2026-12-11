@@ -39,7 +39,7 @@ Settings → Customize → Plugins → add this marketplace, then install **Temp
 The `templafy` plugin bundles the Templafy MCP connector (`https://mcp.templafy.com/`) and
 skills that route presentation and Word document requests to Templafy and keep generation on-brand:
 
-- **create-branded-presentation** — build a deck through Templafy end-to-end.
+- **create-branded-presentation** — build a presentation through Templafy end-to-end.
 - **create-branded-word-document** — build a Word document through Templafy end-to-end.
 - **connect-verify-templafy** — connect and verify the Templafy connector.
 - **discover-templafy** — browse available Document Agents and themes.

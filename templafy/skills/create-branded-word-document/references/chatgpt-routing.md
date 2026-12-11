@@ -4,14 +4,14 @@
 
 A "write a letter / memo / report" request can get pulled into ChatGPT's own built-in document handling
 before the Templafy skill ever runs — the same selection mechanism `create-branded-presentation` guards
-against for decks. For Word documents the competing built-ins are:
+against for presentations. For Word documents the competing built-ins are:
 
 - `canmore.create_textdoc` / `canmore.update_textdoc` — canvas's document-drafting mode, which writes and
   edits a text document directly instead of calling Templafy.
 - Any other built-in "create a document / file" tool, or a code-based generator (python-docx, LibreOffice,
   a hand-built `.docx`).
 
-This is a same-mechanism risk, not a reported incident the way the deck-selection race is (see
+This is a same-mechanism risk, not a reported incident the way the presentation-selection race is (see
 `create-branded-presentation/references/chatgpt-routing.md` and `TESTING-IN-CHATGPT.md` for that
 confirmed case) — there is no equivalent audit log for Word yet. Treat this section as the guard to apply
 if the same symptom shows up here.

@@ -7,7 +7,7 @@ approved themes, Document Agents and Word template.
 ## Skills
 
 - **connect-verify-templafy** — set up and verify the Templafy connection (per-assistant OAuth, layered readiness) before creating documents.
-- **create-branded-presentation** — turn any presentation request into a Templafy deck and keep it on Templafy's tools (the anti-hijack routing guard for ChatGPT).
+- **create-branded-presentation** — turn any presentation request into a Templafy presentation and keep it on Templafy's tools (the anti-hijack routing guard for ChatGPT).
 - **create-branded-word-document** — turn a Word document request into a branded `.docx`: what stays literal, how to write a ```brief that survives expansion, and how to send a document too long for one call.
 - **discover-templafy** — browse the live Document Agents and themes and explain what Templafy offers.
 - **troubleshoot-templafy-mcp** — diagnose Templafy failures (sign-in, no agents/themes, timeouts, widget not rendering).
